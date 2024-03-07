@@ -1,7 +1,7 @@
 ## Content
-* Official download links
-* Bukkit/Spigot/Paper
-* Bungee
+* [Official download links](https://github.com/MrGraycats/EGlowWiki/wiki/Installation#official-download-links)
+* [Bukkit/Spigot/Paper](https://github.com/MrGraycats/EGlowWiki/wiki/Installation#bukkitspigotpaper)
+* [Bungee](https://github.com/MrGraycats/EGlowWiki/wiki/Installation#bungee)e
 
 ## Official download links
 This plugin can be downloaded from [BBB](https://builtbybit.com/resources/eglow-cosmetic-mysql.26176/)
