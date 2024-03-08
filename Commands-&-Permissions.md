@@ -1,6 +1,6 @@
 * [User commands](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#user-commands)
   * [/eglow](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#eglow)
-  * [/eglow help](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#eglow-help)p
+  * [/eglow help](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#eglow-help)
   * [/eglow list](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#eglow-list)
   * [/eglow toggle](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#eglow-toggle)
   * [/eglow visibility (visibility)](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#eglow-visibility-visibility)
