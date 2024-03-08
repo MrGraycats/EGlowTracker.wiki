@@ -5,4 +5,4 @@
 PlaceholderAPI: %placeholder%
 ### List placeholders
 | Placeholder | Description | Example |
-| ----------- | ----------- | ------- |
+| --- | --- | --- |
