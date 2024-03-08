@@ -73,23 +73,23 @@ Check [/eglow color](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-
 * **Permission:** `eglow.command.set`/`eglow.admin.*`
 * **Description:** Enabled the specified blinking glow to the player/NPC.
 ### Player/NPC
-* See /eglow set (player/NPC) (color).
+* See [/eglow set (player/NPC) (color)](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#playernpc).
 ### Color
-* See /eglow color
+* See [/eglow color](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#colors)
 ### Speed
-* See /eglow blink (color) (speed).
+* See [/eglow blink (color) (speed)](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#speed).
 ### /eglow set (player/NPC) (effect)
 * **Permission:** `eglow.command.set`/`eglow.admin.*`
 * **Description:** Enabled the specified effect glow to the player/NPC.
 ### Player/NPC
-* see /eglow set (player/NPC) (color).
+* see [/eglow set (player/NPC) (color)](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#playernpc).
 ### Effect
-* see /eglow (effect).
+* see [/eglow (effect)](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#effects).
 ### /eglow unset (player/NPC)
 * **Permission:** `eglow.command.unset`/`eglow.admin.*`
 * **Description:** Disable the glow for the given player/NPC.
 ### Player/NPC
-* Check /eglow set (player/NPC) (color).
+* Check [/eglow set (player/NPC) (color)](https://github.com/MrGraycats/EGlowTracker/wiki/Commands-&-Permissions#playernpc).
 ### /eglow debug (player)
 * **Permission:** `eglow.command.debug`/`eglow.admin.*`
 * **Description:** Shows debug info, mainly used to find issues in reports.
