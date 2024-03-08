@@ -4,5 +4,5 @@
 ### Usage
 PlaceholderAPI: %placeholder%
 ### List placeholders
-Placeholder | Description | Example 
-|||
+| Placeholder | Description | Example |
+| ----------- | ----------- | ------- |
