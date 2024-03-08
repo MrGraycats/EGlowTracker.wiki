@@ -1,7 +1,7 @@
 * User commands
- * /eglow
- * /eglow help
- * /eglow list
+  * /eglow
+  * /eglow help
+  * /eglow list
  * /eglow toggle
  * /eglow visibility (visibility)
  * /eglow (color)
