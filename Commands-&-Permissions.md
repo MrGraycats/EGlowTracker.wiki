@@ -2,18 +2,18 @@
   * /eglow
   * /eglow help
   * /eglow list
- * /eglow toggle
- * /eglow visibility (visibility)
- * /eglow (color)
- * /eglow blink (color) (speed)
- * /eglow (effect)
+  * /eglow toggle
+  * /eglow visibility (visibility)
+  * /eglow (color)
+  * /eglow blink (color) (speed)
+  * /eglow (effect)
 * Admin commands
- * /eglow set (player/NPC) (color)
- * /eglow set (player/NPC) blink (color) (speed)
- * /eglow set (player/NPC) (effect)
- * /eglow unset (player/NPC)
- * /eglow debug (player)
- * /eglow reload
+  * /eglow set (player/NPC) (color)
+  * /eglow set (player/NPC) blink (color) (speed)
+  * /eglow set (player/NPC) (effect)
+  * /eglow unset (player/NPC)
+  * /eglow debug (player)
+  * /eglow reload
 * Additional permissions
 
 ## User commands
