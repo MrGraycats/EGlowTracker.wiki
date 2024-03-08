@@ -1,6 +1,6 @@
 ## Content
-* Usage
-* List of placeholders
+* [Usage](https://github.com/MrGraycats/EGlowTracker/wiki/Placeholders#usage)
+* [List of placeholders](https://github.com/MrGraycats/EGlowTracker/wiki/Placeholders#list-placeholders)
 ### Usage
 PlaceholderAPI: %placeholder%
 ### List placeholders
