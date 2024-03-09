@@ -1,8 +1,7 @@
 ## Content
-* 
-* 
-* 
-* 
+* [Why can I only glow in one color?](https://github.com/MrGraycats/EGlowTracker/wiki/FAQ#why-can-i-only-glow-in-one-color)
+* [How can I prevent the player nametag having the glow color?](https://github.com/MrGraycats/EGlowTracker/wiki/FAQ#how-can-i-prevent-the-player-nametag-having-the-glow-color)
+* [Does eGlow support Geyser?](https://github.com/MrGraycats/EGlowTracker/wiki/FAQ#does-eglow-support-geyser)
   
 ## Why can I only glow in one color?
 Currently there are currently multiple possible causes:
