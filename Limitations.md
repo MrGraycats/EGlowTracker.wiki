@@ -1,8 +1,8 @@
 ## Content
-* 
-* 
-* 
-* 
+* [Nametag/tabname](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#nametagtabname)
+* [Optifine](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#nametagtabname)
+* [Shaders](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#shaders)
+* [Mods](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#mods)
 ## Nametag/tabname
 Issue:
 * Your nametag will get the color of the active glow which can also be the case for your tabname.  
