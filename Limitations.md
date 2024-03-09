@@ -9,7 +9,7 @@ Issue:
   
 Solution:
 * TAB by NEZNAMY: Using TAB's unlimited nametag mode you can set a customtagname. (or enable smart-TAB-nametag-handler to automatically do this)
-There are NO other solutions to this as it's a vanilla behavior and part of the game. To change this vanilla behavior please upvote this: [Minecraft feedback - my suggestion](https://web.archive.org/web/20240228112602mp_/https://feedback.minecraft.net/hc/en-us/community/posts/360075673311-Ability-to-prevent-nametag-having-the-color-of-the-glowing-effect)
+There are NO other solutions to this as it's a vanilla behavior and part of the game. To change this vanilla behavior please upvote this: [Minecraft feedback - my suggestion](https://feedback.minecraft.net/hc/en-us/community/posts/360075673311-Ability-to-prevent-nametag-having-the-color-of-the-glowing-effect)
 ## Optifine
 Issue:
 * Some settings in optifine may render the glow incorrectly.  
