@@ -1,6 +1,6 @@
 ## Content
 * [Nametag/tabname](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#nametagtabname)
-* [Optifine](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#nametagtabname)
+* [Optifine](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#optifine)
 * [Shaders](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#shaders)
 * [Mods](https://github.com/MrGraycats/EGlowTracker/wiki/Limitations#mods)
 ## Nametag/tabname
